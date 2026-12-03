@@ -1,0 +1,8 @@
+annotations:
+  - checks:
+      - binary-artifacts
+      - pinned-dependencies
+      - branch-protection
+      - ci-tests
+    reasons:
+      - reason: test-data # the binary files and files with unpinned dependencies are only used for testing
